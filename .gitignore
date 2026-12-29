@@ -1,0 +1,12 @@
+.DS_Store
+*.dSYM/
+*.o
+*.out
+
+BankingSystem/banking
+BankingSystem/banking_system
+
+StudentRecordSystem/student
+StudentRecordSystem/student_record_system
+
+.vscode/
